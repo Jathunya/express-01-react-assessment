@@ -1,0 +1,14 @@
+POST http://localhost:3000/members
+Content-Type: application/json
+
+{
+    "name": "deen",
+    "lastname": "Deemak",
+    "position": "Software Developer"
+}
+
+###
+GET http://localhost:3000/members
+
+### DELETE request
+DELETE http://localhost:3000/members/1
